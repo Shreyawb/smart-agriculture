@@ -1,0 +1,183 @@
+.disease-container {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* সবুজ হেডার ব্যানার */
+.disease-banner {
+  background: linear-gradient(135deg, #059669, #047857);
+  color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(5, 150, 105, 0.2);
+  margin-bottom: 24px;
+}
+
+.disease-banner h1 {
+  margin: 0 0 6px 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.disease-banner p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* দুই কলামের গ্রিড লেআউট */
+.disease-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .disease-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* সাদা কার্ড ডিজাইন */
+.disease-card {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #f9fafb;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #059669;
+  background-color: #ffffff;
+}
+
+.image-preview {
+  margin-top: 12px;
+}
+
+.image-preview img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+/* সবুজ বাটন */
+.detect-btn {
+  width: 100%;
+  background-color: #059669;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.detect-btn:hover {
+  background-color: #047857;
+}
+
+.detect-btn:disabled {
+  background-color: #6ee7b7;
+  cursor: not-allowed;
+}
+
+/* ডান পাশের ফলাফল কার্ড */
+.result-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.result-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0 0 16px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.result-placeholder {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #9ca3af;
+  padding: 40px 20px;
+  font-size: 14px;
+}
+
+.result-box-disease {
+  background-color: #fef2f2;
+  border-left: 4px solid #ef4444;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.result-box-disease .tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: #dc2626;
+  text-transform: uppercase;
+  margin: 0 0 4px 0;
+}
+
+.result-box-disease .value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.result-box-remedy {
+  background-color: #ecfdf5;
+  border-left: 4px solid #059669;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.result-box-remedy .tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: #047857;
+  text-transform: uppercase;
+  margin: 0 0 4px 0;
+}
+
+.result-box-remedy .value {
+  font-size: 14px;
+  color: #1f2937;
+  line-height: 1.6;
+  margin: 0;
+}
